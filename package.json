@@ -1,0 +1,21 @@
+{
+  "name": "marker-bot",
+  "version": "1.0.0",
+  "description": "🌌 Leda Markeri Bot — NEON System",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Leda System",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.13.6",
+    "discord.js": "^14.25.1",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1"
+  }
+}
